@@ -1,0 +1,13 @@
+# 登录态（含会话级 cookie，绝不能提交）
+profile_fish/
+.profile/
+
+# 预览/结果截图
+out/
+
+# 依赖
+node_modules/
+
+# 系统文件
+.DS_Store
+*.log
